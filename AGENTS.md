@@ -259,7 +259,13 @@ Never render unvalidated model output.
 
 ## GPT-5.6 responsibilities
 
-Use GPT-5.6 only for tasks requiring interpretation and generation.
+Use GPT-5.6 Luna for all application model calls.
+
+The exact OpenAI API model ID is:
+
+`gpt-5.6-luna`
+
+Do not use the generic `gpt-5.6` alias, GPT-5.6 Sol, or GPT-5.6 Terra.
 
 GPT-5.6 should:
 
@@ -502,6 +508,12 @@ Implement:
 Do not rely on color alone for correctness or category membership.
 
 ## Technical scope
+
+Read the model ID from a server-side environment variable:
+
+`OPENAI_MODEL=gpt-5.6-luna`
+
+Default to `gpt-5.6-luna` when the variable is absent.
 
 Build with:
 
